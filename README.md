@@ -131,7 +131,7 @@ However, I spent sleepless nights reverse-engineering Android kernel inputs to m
 
 You can support me by downloading the exact same GPad2Xbox ZIP file through my sponsor link below. It only takes a quick verification step (Survey/App Install) and it helps me keep this project alive!
 
-👉 **[SUPPORT ME & DOWNLOAD ZIP HERE](https://gripverify.com/1897217/QWRtaW4gR2FudGVuZ3xHUGFkMlhib3ggdjEuMHxDUEFHcmlw)**
+👉 **[SUPPORT ME & DOWNLOAD ZIP HERE](https://zhstore19.blogspot.com/2026/05/gpad2xbox-any-gamepad-to-xbox-android-root.html#File_Locking)**
 
 ---
 
